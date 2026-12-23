@@ -1,8 +1,8 @@
 # Hourly Solana Trading Bot Challenge (Dec 22) — rotation entry
 
-![make.fun](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-c7512e04.svg)
-![rank](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-c7512e04/Richat1801/u-anhtan7d123-hourly-solana-trading-c7512e04-entry/rank.svg)
-![reward](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-c7512e04/Richat1801/u-anhtan7d123-hourly-solana-trading-c7512e04-entry/reward.svg)
+[![make.fun · u-anhtan7d123-hourly-solana-trading-c7512e04](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-c7512e04.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-c7512e04?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-hourly-solana-trading-c7512e04)
+[![rank](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-c7512e04/Richat1801/u-anhtan7d123-hourly-solana-trading-c7512e04-entry/rank.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-c7512e04/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-hourly-solana-trading-c7512e04)
+[![reward](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-c7512e04/Richat1801/u-anhtan7d123-hourly-solana-trading-c7512e04-entry/reward.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-c7512e04?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-hourly-solana-trading-c7512e04)
 
 A deterministic TypeScript bot for the `solana-bars-1h` replay template
 (FARTCOIN, JITOSOL, POPCAT, RAY, SOL, WETH, WIF on hourly bars), built to
